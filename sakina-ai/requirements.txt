@@ -1,0 +1,14 @@
+flask
+flask-cors
+python-dotenv
+numpy
+google-generativeai
+openai
+streamlit
+edge-tts
+tensorflow
+librosa
+scikit-learn
+pandas
+groq
+

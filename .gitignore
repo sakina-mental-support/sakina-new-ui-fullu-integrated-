@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+.eslintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.pytest_cache/
+
+# Environment Variables (IMPORTANT: KEYS ARE PROTECTED)
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+sakina-ai/models/*.keras
+sakina-ai/data/ravdess_processed/
